@@ -4,7 +4,7 @@ boto3==1.44.10
 botocore==1.44.10
 django-environ==0.14.0
 django-storages==1.14.6
-Django==5.2.19
+Django==5.2.20
 djangorestframework==3.18.3
 djangorestframework_simplejwt==5.5.1
 drf-spectacular==0.30.0
